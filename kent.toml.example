@@ -1,0 +1,38 @@
+# Configuración de kent. Las rutas relativas son relativas a este archivo.
+template = "default"     # nombre incluido, carpeta o archivo .typ
+context = 4              # líneas previas al código comentado (-1 = hunk completo)
+# tz = "America/Argentina/Buenos_Aires"
+# enunciado = "repo:README.md"   # o un archivo local .md
+# images = true          # descargar e incrustar las imágenes del Markdown
+# commits = true
+# events = true
+# description = true
+# summary = true
+
+[meta]
+# Cualquier clave queda disponible en la plantilla como meta.<clave>.
+# Se pueden usar {repo}, {pr}, {pr_title}, {autor} dentro de los valores.
+institucion = "Universidad"
+materia = "Programación I"
+docente = "Docente"
+# comision = "Comisión A"
+titulo = "Corrección: {pr_title}"
+# logo = "logo.png"
+
+[cache]
+# Respuestas de GitHub guardadas en disco (~/.cache/kent) para no repetir consultas.
+# enabled = true
+# ttl = "10m"        # PRs y métricas: antes de esto no se consulta GitHub;
+#                    # después se revalida con una consulta liviana
+# list_ttl = "1h"    # listados de repositorios de la organización
+# dir = "~/.cache/kent"
+
+[code]
+# Código completo del repositorio (en el último commit del PR) al final del PDF.
+# enabled = true
+# gitignore = true     # respetar los .gitignore del repositorio
+# exclude = ["*.md", "docs/"]   # patrones adicionales, estilo .gitignore
+# max_kb = 200         # archivos más grandes se listan pero no se muestran
+# max_files = 400
+# scope = "all"        # "modified": solo los archivos cambiados en el PR
+# attach = false       # adjuntar el repositorio completo (sin .git) como .zip
